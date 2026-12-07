@@ -1,0 +1,792 @@
+{
+ "products": [
+  {
+   "slug": "eko-heavyweight-tee",
+   "name": "Èkó heavyweight tee",
+   "category": "tops",
+   "type": "tee",
+   "price": 26000,
+   "colours": [
+    {
+     "name": "Cream",
+     "hex": "#efe6d8",
+     "images": []
+    },
+    {
+     "name": "Espresso",
+     "hex": "#3b2a20",
+     "images": []
+    },
+    {
+     "name": "Washed black",
+     "hex": "#2b2725",
+     "images": []
+    },
+    {
+     "name": "Stone",
+     "hex": "#b9aa96",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "S",
+     "stock": 14
+    },
+    {
+     "label": "M",
+     "stock": 14
+    },
+    {
+     "label": "L",
+     "stock": 14
+    },
+    {
+     "label": "XL",
+     "stock": 14
+    },
+    {
+     "label": "XXL",
+     "stock": 3
+    }
+   ],
+   "badge": "New",
+   "featured": true,
+   "art": {
+    "bg": "#e0d2bf"
+   },
+   "description": "Our everyday tee in 300gsm combed cotton jersey. Dense enough to hold its shape, soft from the first wear.",
+   "fit": "Boxy with a dropped shoulder. Take your usual size, or size down for a closer fit.",
+   "care": "Machine wash cold, inside out. Dry flat.",
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "gbagada-boxy-tee",
+   "name": "Gbagada boxy tee",
+   "category": "tops",
+   "type": "tee",
+   "price": 24000,
+   "colours": [
+    {
+     "name": "Bone",
+     "hex": "#e6dccb",
+     "images": []
+    },
+    {
+     "name": "Mocha",
+     "hex": "#6f5443",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "S",
+     "stock": 10
+    },
+    {
+     "label": "M",
+     "stock": 10
+    },
+    {
+     "label": "L",
+     "stock": 10
+    },
+    {
+     "label": "XL",
+     "stock": 10
+    },
+    {
+     "label": "XXL",
+     "stock": 3
+    }
+   ],
+   "art": {
+    "bg": "#3b2a20"
+   },
+   "description": "A cropped, wide tee in 260gsm cotton with a thick ribbed collar and a small tonal Dera mark at the back neck.",
+   "fit": "Cropped and wide.",
+   "care": "Machine wash cold. Dry flat.",
+   "badge": null,
+   "featured": false,
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "ikeja-armless-tee",
+   "name": "Ikeja armless tee",
+   "category": "tops",
+   "type": "armless",
+   "price": 19000,
+   "colours": [
+    {
+     "name": "Washed black",
+     "hex": "#2b2725",
+     "images": []
+    },
+    {
+     "name": "Cream",
+     "hex": "#efe6d8",
+     "images": []
+    },
+    {
+     "name": "Olive",
+     "hex": "#5d5a3c",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "S",
+     "stock": 10
+    },
+    {
+     "label": "M",
+     "stock": 10
+    },
+    {
+     "label": "L",
+     "stock": 10
+    },
+    {
+     "label": "XL",
+     "stock": 10
+    },
+    {
+     "label": "XXL",
+     "stock": 3
+    }
+   ],
+   "badge": "New",
+   "featured": true,
+   "art": {
+    "bg": "#ece2d3"
+   },
+   "description": "Sleeveless tee with deep armholes, cut from garment-washed 240gsm jersey. Made for Lagos heat and the gym.",
+   "fit": "Relaxed. Take your usual size.",
+   "care": "Machine wash cold.",
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "marina-ribbed-armless",
+   "name": "Marina ribbed armless",
+   "category": "tops",
+   "type": "armless",
+   "price": 17000,
+   "colours": [
+    {
+     "name": "Espresso",
+     "hex": "#3b2a20",
+     "images": []
+    },
+    {
+     "name": "Bone",
+     "hex": "#e6dccb",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "XS",
+     "stock": 10
+    },
+    {
+     "label": "S",
+     "stock": 10
+    },
+    {
+     "label": "M",
+     "stock": 10
+    },
+    {
+     "label": "L",
+     "stock": 10
+    },
+    {
+     "label": "XL",
+     "stock": 3
+    }
+   ],
+   "art": {
+    "bg": "#e6dccb"
+   },
+   "description": "Fitted armless top in heavy rib. Layers under an open hoodie or works on its own.",
+   "fit": "Close fitting through the body.",
+   "care": "Machine wash cold.",
+   "badge": null,
+   "featured": false,
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "third-mainland-hoodie",
+   "name": "Third Mainland hoodie",
+   "category": "tops",
+   "type": "hoodie",
+   "price": 68000,
+   "colours": [
+    {
+     "name": "Espresso",
+     "hex": "#3b2a20",
+     "images": []
+    },
+    {
+     "name": "Stone",
+     "hex": "#b9aa96",
+     "images": []
+    },
+    {
+     "name": "Washed black",
+     "hex": "#2b2725",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "M",
+     "stock": 6
+    },
+    {
+     "label": "L",
+     "stock": 6
+    },
+    {
+     "label": "XL",
+     "stock": 6
+    },
+    {
+     "label": "XXL",
+     "stock": 3
+    }
+   ],
+   "badge": "Drop 04",
+   "featured": true,
+   "art": {
+    "bg": "#e0d2bf"
+   },
+   "description": "Garment-washed 450gsm brushed fleece with a double-layer hood and a raw-edge kangaroo pocket. Numbered edition of 150.",
+   "fit": "Oversized. Size down for a regular fit.",
+   "care": "Machine wash cold, do not tumble dry.",
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "surulere-heavyweight-hoodie",
+   "name": "Surulere heavyweight hoodie",
+   "category": "tops",
+   "type": "hoodie",
+   "price": 62000,
+   "colours": [
+    {
+     "name": "Cream",
+     "hex": "#efe6d8",
+     "images": []
+    },
+    {
+     "name": "Olive",
+     "hex": "#5d5a3c",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "S",
+     "stock": 10
+    },
+    {
+     "label": "M",
+     "stock": 10
+    },
+    {
+     "label": "L",
+     "stock": 10
+    },
+    {
+     "label": "XL",
+     "stock": 10
+    },
+    {
+     "label": "XXL",
+     "stock": 3
+    }
+   ],
+   "featured": true,
+   "art": {
+    "bg": "#3b2a20"
+   },
+   "description": "420gsm loopback hoodie with ribbed side panels and a clean, unbranded front.",
+   "fit": "Relaxed. Take your usual size.",
+   "care": "Machine wash cold, do not tumble dry.",
+   "badge": null,
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "lekki-cargo-pant",
+   "name": "Lekki cargo pant",
+   "category": "bottoms",
+   "type": "cargo",
+   "price": 56000,
+   "colours": [
+    {
+     "name": "Olive",
+     "hex": "#5d5a3c",
+     "images": []
+    },
+    {
+     "name": "Espresso",
+     "hex": "#3b2a20",
+     "images": []
+    },
+    {
+     "name": "Stone",
+     "hex": "#b9aa96",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "28",
+     "stock": 4
+    },
+    {
+     "label": "30",
+     "stock": 4
+    },
+    {
+     "label": "32",
+     "stock": 4
+    },
+    {
+     "label": "34",
+     "stock": 4
+    },
+    {
+     "label": "36",
+     "stock": 3
+    }
+   ],
+   "badge": "Low stock",
+   "featured": true,
+   "art": {
+    "bg": "#ece2d3"
+   },
+   "description": "Wide cargo in heavy cotton twill with bellowed side pockets, a gusseted crotch and an adjustable hem.",
+   "fit": "Wide leg, mid rise. Order your waist size.",
+   "care": "Machine wash cold, inside out.",
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "oshodi-utility-cargo",
+   "name": "Oshodi utility cargo",
+   "category": "bottoms",
+   "type": "cargo",
+   "price": 59000,
+   "colours": [
+    {
+     "name": "Washed black",
+     "hex": "#2b2725",
+     "images": []
+    },
+    {
+     "name": "Sand",
+     "hex": "#c8b08a",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "28",
+     "stock": 5
+    },
+    {
+     "label": "30",
+     "stock": 5
+    },
+    {
+     "label": "32",
+     "stock": 5
+    },
+    {
+     "label": "34",
+     "stock": 5
+    },
+    {
+     "label": "36",
+     "stock": 3
+    }
+   ],
+   "badge": "Drop 04",
+   "art": {
+    "bg": "#e6dccb"
+   },
+   "description": "Ripstop utility cargo with six pockets and a webbing belt. Part of Drop 04.",
+   "fit": "Relaxed straight leg.",
+   "care": "Machine wash cold.",
+   "featured": false,
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "surulere-jogger",
+   "name": "Surulere jogger",
+   "category": "bottoms",
+   "type": "jogger",
+   "price": 42000,
+   "colours": [
+    {
+     "name": "Espresso",
+     "hex": "#3b2a20",
+     "images": []
+    },
+    {
+     "name": "Stone",
+     "hex": "#b9aa96",
+     "images": []
+    },
+    {
+     "name": "Washed black",
+     "hex": "#2b2725",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "S",
+     "stock": 10
+    },
+    {
+     "label": "M",
+     "stock": 10
+    },
+    {
+     "label": "L",
+     "stock": 10
+    },
+    {
+     "label": "XL",
+     "stock": 10
+    },
+    {
+     "label": "XXL",
+     "stock": 3
+    }
+   ],
+   "featured": true,
+   "art": {
+    "bg": "#e0d2bf"
+   },
+   "description": "Heavyweight fleece jogger with a flat drawcord, deep pockets and ribbed cuffs. Pairs with the Surulere hoodie.",
+   "fit": "Relaxed through the thigh, tapered to the cuff.",
+   "care": "Machine wash cold.",
+   "badge": null,
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "ajah-fleece-jogger",
+   "name": "Ajah fleece jogger",
+   "category": "bottoms",
+   "type": "jogger",
+   "price": 45000,
+   "colours": [
+    {
+     "name": "Cream",
+     "hex": "#efe6d8",
+     "images": []
+    },
+    {
+     "name": "Mocha",
+     "hex": "#6f5443",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "S",
+     "stock": 10
+    },
+    {
+     "label": "M",
+     "stock": 10
+    },
+    {
+     "label": "L",
+     "stock": 10
+    },
+    {
+     "label": "XL",
+     "stock": 10
+    },
+    {
+     "label": "XXL",
+     "stock": 3
+    }
+   ],
+   "art": {
+    "bg": "#3b2a20"
+   },
+   "description": "Brushed-back fleece jogger with a zipped back pocket.",
+   "fit": "Regular fit, tapered.",
+   "care": "Machine wash cold.",
+   "badge": null,
+   "featured": false,
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "ikoyi-straight-pant",
+   "name": "Ikoyi straight pant",
+   "category": "bottoms",
+   "type": "pants",
+   "price": 52000,
+   "colours": [
+    {
+     "name": "Stone",
+     "hex": "#b9aa96",
+     "images": []
+    },
+    {
+     "name": "Espresso",
+     "hex": "#3b2a20",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "28",
+     "stock": 10
+    },
+    {
+     "label": "30",
+     "stock": 10
+    },
+    {
+     "label": "32",
+     "stock": 10
+    },
+    {
+     "label": "34",
+     "stock": 10
+    },
+    {
+     "label": "36",
+     "stock": 3
+    }
+   ],
+   "featured": true,
+   "art": {
+    "bg": "#ece2d3"
+   },
+   "description": "Clean straight-leg pant in brushed cotton drill with a pressed front crease. Dresses up a tee.",
+   "fit": "Straight leg, sits on the waist.",
+   "care": "Machine wash cold, warm iron.",
+   "badge": null,
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "vi-denim-jorts",
+   "name": "VI denim jorts",
+   "category": "bottoms",
+   "type": "jorts",
+   "price": 38000,
+   "colours": [
+    {
+     "name": "Washed denim",
+     "hex": "#5a6b7f",
+     "images": []
+    },
+    {
+     "name": "Washed black",
+     "hex": "#2b2725",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "28",
+     "stock": 10
+    },
+    {
+     "label": "30",
+     "stock": 10
+    },
+    {
+     "label": "32",
+     "stock": 10
+    },
+    {
+     "label": "34",
+     "stock": 10
+    },
+    {
+     "label": "36",
+     "stock": 3
+    }
+   ],
+   "badge": "New",
+   "featured": true,
+   "art": {
+    "bg": "#ece2d3"
+   },
+   "description": "Long, baggy jorts in 13oz washed denim with a raw hem that frays a little more every wash.",
+   "fit": "Baggy, sits below the knee.",
+   "care": "Wash rarely, cold and inside out.",
+   "collectionName": "Essentials"
+  },
+  {
+   "slug": "mainland-carpenter-jorts",
+   "name": "Mainland carpenter jorts",
+   "category": "bottoms",
+   "type": "jorts",
+   "price": 41000,
+   "colours": [
+    {
+     "name": "Sand",
+     "hex": "#c8b08a",
+     "images": []
+    },
+    {
+     "name": "Espresso",
+     "hex": "#3b2a20",
+     "images": []
+    }
+   ],
+   "sizes": [
+    {
+     "label": "28",
+     "stock": 10
+    },
+    {
+     "label": "30",
+     "stock": 10
+    },
+    {
+     "label": "32",
+     "stock": 10
+    },
+    {
+     "label": "34",
+     "stock": 10
+    },
+    {
+     "label": "36",
+     "stock": 3
+    }
+   ],
+   "art": {
+    "bg": "#3b2a20"
+   },
+   "description": "Carpenter jorts in canvas with a hammer loop and tool pocket.",
+   "fit": "Relaxed, sits just below the knee.",
+   "care": "Machine wash cold.",
+   "badge": null,
+   "featured": false,
+   "collectionName": "Essentials"
+  }
+ ],
+ "campaigns": [
+  {
+   "title": "Built heavy. Worn daily.",
+   "eyebrow": "The essentials",
+   "subtitle": "300gsm tees, heavyweight hoodies and cargos, cut and finished in Lagos.",
+   "videoUrl": "",
+   "posterUrl": "",
+   "ctaLabel": "Shop the collection",
+   "ctaHref": "/shop",
+   "theme": "espresso",
+   "order": 1
+  },
+  {
+   "title": "Third Mainland.",
+   "eyebrow": "Drop 04, opens Friday",
+   "subtitle": "Washed hoodies and utility cargos, 150 numbered pieces.",
+   "videoUrl": "",
+   "posterUrl": "",
+   "ctaLabel": "See the drop",
+   "ctaHref": "/drops",
+   "theme": "dusk",
+   "order": 2
+  },
+  {
+   "title": "Jorts season.",
+   "eyebrow": "The summer edit",
+   "subtitle": "Denim jorts and armless tees for Lagos heat.",
+   "videoUrl": "",
+   "posterUrl": "",
+   "ctaLabel": "Shop bottoms",
+   "ctaHref": "/shop/bottoms",
+   "theme": "cream",
+   "order": 3
+  }
+ ],
+ "posts": [
+  {
+   "handle": "@tolu.wears",
+   "place": "Surulere",
+   "caption": "Sunday reset.",
+   "product": "third-mainland-hoodie",
+   "art": {
+    "bg": "#e0d2bf",
+    "fill": "#3b2a20",
+    "garment": "hoodie"
+   }
+  },
+  {
+   "handle": "@kemi_in_lagos",
+   "place": "Lekki Phase 1",
+   "caption": "Errands, but make it heavy cotton.",
+   "product": "lekki-cargo-pant",
+   "art": {
+    "bg": "#3b2a20",
+    "fill": "#5d5a3c",
+    "garment": "cargo"
+   }
+  },
+  {
+   "handle": "@obi.archive",
+   "place": "Magodo",
+   "caption": "Weekend uniform.",
+   "product": "eko-heavyweight-tee",
+   "art": {
+    "bg": "#6f5443",
+    "fill": "#efe6d8",
+    "garment": "tee"
+   }
+  },
+  {
+   "handle": "@ada.fits",
+   "place": "Ikeja GRA",
+   "caption": "Too hot for sleeves.",
+   "product": "ikeja-armless-tee",
+   "art": {
+    "bg": "#ece2d3",
+    "fill": "#2b2725",
+    "garment": "armless"
+   }
+  },
+  {
+   "handle": "@segun.fits",
+   "place": "Victoria Island",
+   "caption": "Jorts all week.",
+   "product": "vi-denim-jorts",
+   "art": {
+    "bg": "#e6dccb",
+    "fill": "#5a6b7f",
+    "garment": "jorts"
+   }
+  },
+  {
+   "handle": "@zara.adeyemi",
+   "place": "London",
+   "caption": "Lagos, by way of Peckham.",
+   "product": "surulere-jogger",
+   "art": {
+    "bg": "#c9b29a",
+    "fill": "#3b2a20",
+    "garment": "jogger"
+   }
+  }
+ ],
+ "drop": {
+  "name": "Drop 04: Third Mainland",
+  "description": "Garment-washed hoodies and utility cargos, 150 numbered pieces. Opens online and on WhatsApp at the same time.",
+  "pieces": 150,
+  "productSlugs": [
+   "third-mainland-hoodie",
+   "oshodi-utility-cargo"
+  ]
+ }
+}

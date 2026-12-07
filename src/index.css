@@ -1,0 +1,163 @@
+/* One family across the store and admin: Archivo, with weight (100–900) and width (62–125%) axes.
+   Covers ₦ and Yoruba letters (Ẹ, ọ, ṣ, tone marks), which many web fonts lack. */
+@import "@fontsource-variable/archivo/wdth.css";
+@import "tailwindcss";
+
+/* ── Dera tokens ─────────────────────────────────────────────
+   Indigo  : adire dye, the brand's dark
+   Wash    : espresso after a few washes, the mid tone
+   Cotton  : undyed cloth, the page
+   Ink     : espresso-black for text
+   Marigold: live moments only (drops, countdowns)
+   Palm    : WhatsApp + success states
+──────────────────────────────────────────────────────────── */
+@theme {
+  --color-espresso: #3b2a20;
+  --color-espresso-deep: #24180f;
+  --color-mocha: #6f5443;
+  --color-latte: #c9b29a;
+  --color-cream: #f5efe6;
+  --color-cream-dim: #ebe3d6;
+  --color-ink: #1f1611;
+  --color-sand: #b8925f;
+  --color-palm: #1f7a4d;
+  --color-sale: #a3341f;
+
+  --font-display: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Archivo Variable", ui-sans-serif, system-ui, sans-serif;
+
+  --ease-cloth: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+@layer base {
+  /* Tailwind v4 leaves buttons with the default arrow; show the hand on anything clickable. */
+  button:not(:disabled),
+  [role='button']:not([aria-disabled='true']),
+  [role='switch'],
+  [role='tab'],
+  [role='option'],
+  [role='menuitem'],
+  a[href],
+  summary,
+  label[for],
+  label:has(input[type='checkbox'], input[type='radio'], input[type='file']),
+  select:not(:disabled),
+  input[type='checkbox']:not(:disabled),
+  input[type='radio']:not(:disabled),
+  input[type='range']:not(:disabled),
+  input[type='color']:not(:disabled),
+  input[type='file']:not(:disabled),
+  input[type='file']::file-selector-button,
+  input[type='date']::-webkit-calendar-picker-indicator,
+  input[type='datetime-local']::-webkit-calendar-picker-indicator {
+    cursor: pointer;
+  }
+  button:disabled,
+  select:disabled,
+  input:disabled,
+  [aria-disabled='true'] {
+    cursor: not-allowed;
+  }
+  html {
+    background: var(--color-cream);
+    color: var(--color-ink);
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+  body {
+    font-family: var(--font-sans);
+    font-size: 1rem;
+    line-height: 1.55;
+  }
+  :focus-visible {
+    outline: 2px solid var(--color-mocha);
+    outline-offset: 3px;
+    border-radius: 4px;
+  }
+  ::selection {
+    background: var(--color-marigold);
+    color: var(--color-ink);
+  }
+}
+
+/* Headlines: the same family, narrowed. */
+@utility font-condensed {
+  font-family: var(--font-display);
+  font-stretch: 72%;
+}
+
+@utility tabular {
+  font-variant-numeric: tabular-nums;
+}
+
+@utility no-scrollbar {
+  scrollbar-width: none;
+  &::-webkit-scrollbar {
+    display: none;
+  }
+}
+
+/* Film grain, used over the campaign film placeholder */
+.grain::after {
+  content: "";
+  position: absolute;
+  inset: -50%;
+  pointer-events: none;
+  opacity: 0.18;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='2' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
+  animation: grain 0.9s steps(4) infinite;
+}
+
+@keyframes grain {
+  0% { transform: translate(0, 0); }
+  25% { transform: translate(-3%, 2%); }
+  50% { transform: translate(2%, -3%); }
+  75% { transform: translate(-2%, -1%); }
+  100% { transform: translate(0, 0); }
+}
+
+/* Slow drift of dye blooms inside the film placeholder */
+@keyframes bloom-a {
+  0%, 100% { transform: translate(-10%, -6%) scale(1); }
+  50% { transform: translate(12%, 8%) scale(1.25); }
+}
+@keyframes bloom-b {
+  0%, 100% { transform: translate(14%, 10%) scale(1.1); }
+  50% { transform: translate(-12%, -10%) scale(0.9); }
+}
+/* Sign-up page lookbook wall: the column is doubled, so moving it up by half (plus half a gap) loops seamlessly. */
+@keyframes wall {
+  from {
+    transform: translateY(0);
+  }
+  to {
+    transform: translateY(calc(-50% - 6px));
+  }
+}
+
+@keyframes drift {
+  from { transform: translate3d(0, 0, 0) rotate(-8deg) scale(1.3); }
+  to { transform: translate3d(-12%, -8%, 0) rotate(-8deg) scale(1.3); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0) rotate(-2deg); }
+  50% { transform: translateY(-2.5%) rotate(1deg); }
+}
+@keyframes progress {
+  from { transform: scaleX(0); }
+  to { transform: scaleX(1); }
+}
+@keyframes drift-x {
+  from { transform: translateX(0); }
+  to { transform: translateX(-30%); }
+}
