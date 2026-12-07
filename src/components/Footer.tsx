@@ -60,7 +60,7 @@ export function Footer() {
             ) : (
               <form
                 onSubmit={submit}
-                className="mt-6 flex max-w-[480px] flex-col gap-3 sm:flex-row"
+                className="mt-6 flex max-w-120 flex-col gap-3 sm:flex-row"
                 noValidate
               >
                 <label htmlFor="news" className="sr-only">
